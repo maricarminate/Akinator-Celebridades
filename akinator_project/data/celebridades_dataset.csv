@@ -1,0 +1,52 @@
+nome,profissao,genero,nacionalidade,vivo,decada_nascimento,area_atuacao,premio_oscar,premio_grammy,premio_mundial,cabelo_loiro,barba,tatuagens,comedia,acao,romance,musica_pop,musica_rock,musica_rap,esporte_futebol,esporte_basquete,politica
+Lionel Messi,atleta,masculino,argentina,sim,1980s,futebol,nao,nao,sim,nao,sim,sim,nao,nao,nao,nao,nao,nao,sim,nao,nao
+Cristiano Ronaldo,atleta,masculino,portugal,sim,1980s,futebol,nao,nao,sim,nao,nao,sim,nao,nao,nao,nao,nao,nao,sim,nao,nao
+Neymar Jr,atleta,masculino,brasil,sim,1990s,futebol,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao,sim,nao,nao
+Pelé,atleta,masculino,brasil,nao,1940s,futebol,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao,nao,sim,nao,nao
+Michael Jordan,atleta,masculino,eua,sim,1960s,basquete,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao,sim,nao
+LeBron James,atleta,masculino,eua,sim,1980s,basquete,nao,nao,nao,nao,sim,sim,nao,nao,nao,nao,nao,nao,nao,sim,nao
+Beyoncé,cantora,feminino,eua,sim,1980s,musica,nao,sim,nao,sim,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Rihanna,cantora,feminino,barbados,sim,1980s,musica,nao,sim,nao,nao,nao,sim,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Taylor Swift,cantora,feminino,eua,sim,1980s,musica,nao,sim,nao,sim,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Ariana Grande,cantora,feminino,eua,sim,1990s,musica,nao,sim,nao,nao,nao,sim,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Ed Sheeran,cantor,masculino,inglaterra,sim,1990s,musica,nao,sim,nao,sim,sim,sim,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Bruno Mars,cantor,masculino,eua,sim,1980s,musica,nao,sim,nao,nao,nao,sim,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Eminem,cantor,masculino,eua,sim,1970s,musica,nao,sim,nao,sim,sim,sim,nao,nao,nao,nao,nao,sim,nao,nao,nao
+Drake,cantor,masculino,canada,sim,1980s,musica,nao,sim,nao,nao,sim,sim,nao,nao,nao,nao,nao,sim,nao,nao,nao
+Post Malone,cantor,masculino,eua,sim,1990s,musica,nao,nao,nao,nao,sim,sim,nao,nao,nao,nao,nao,sim,nao,nao,nao
+Madonna,cantora,feminino,eua,sim,1950s,musica,nao,sim,nao,sim,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Michael Jackson,cantor,masculino,eua,nao,1950s,musica,nao,sim,nao,nao,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao
+Freddie Mercury,cantor,masculino,inglaterra,nao,1940s,musica,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao
+Elvis Presley,cantor,masculino,eua,nao,1930s,musica,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao
+Bob Marley,cantor,masculino,jamaica,nao,1940s,musica,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao
+Leonardo DiCaprio,ator,masculino,eua,sim,1970s,cinema,sim,nao,nao,sim,sim,nao,nao,sim,sim,nao,nao,nao,nao,nao,nao
+Brad Pitt,ator,masculino,eua,sim,1960s,cinema,sim,nao,nao,sim,sim,nao,nao,sim,sim,nao,nao,nao,nao,nao,nao
+Tom Cruise,ator,masculino,eua,sim,1960s,cinema,nao,nao,nao,nao,nao,nao,nao,sim,sim,nao,nao,nao,nao,nao,nao
+Johnny Depp,ator,masculino,eua,sim,1960s,cinema,nao,nao,nao,nao,sim,sim,nao,sim,sim,nao,nao,nao,nao,nao,nao
+Robert Downey Jr,ator,masculino,eua,sim,1960s,cinema,nao,nao,nao,nao,sim,sim,nao,sim,nao,nao,nao,nao,nao,nao,nao
+Dwayne Johnson,ator,masculino,eua,sim,1970s,cinema,nao,nao,nao,nao,nao,sim,sim,sim,nao,nao,nao,nao,nao,nao,nao
+Will Smith,ator,masculino,eua,sim,1960s,cinema,sim,nao,nao,nao,nao,sim,sim,sim,nao,nao,nao,nao,nao,nao,nao
+Denzel Washington,ator,masculino,eua,sim,1950s,cinema,sim,nao,nao,nao,sim,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao
+Morgan Freeman,ator,masculino,eua,sim,1930s,cinema,sim,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao
+Angelina Jolie,atriz,feminino,eua,sim,1970s,cinema,sim,nao,nao,nao,nao,sim,nao,sim,nao,nao,nao,nao,nao,nao,nao
+Scarlett Johansson,atriz,feminino,eua,sim,1980s,cinema,nao,nao,nao,sim,nao,sim,nao,sim,sim,nao,nao,nao,nao,nao,nao
+Jennifer Lawrence,atriz,feminino,eua,sim,1990s,cinema,sim,nao,nao,sim,nao,nao,sim,sim,nao,nao,nao,nao,nao,nao,nao
+Emma Watson,atriz,feminino,inglaterra,sim,1990s,cinema,nao,nao,nao,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao
+Meryl Streep,atriz,feminino,eua,sim,1940s,cinema,sim,nao,nao,sim,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao
+Julia Roberts,atriz,feminino,eua,sim,1960s,cinema,sim,nao,nao,nao,nao,nao,sim,nao,sim,nao,nao,nao,nao,nao,nao
+Charlize Theron,atriz,feminino,africa_do_sul,sim,1970s,cinema,sim,nao,nao,sim,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao
+Zendaya,atriz,feminino,eua,sim,1990s,cinema,nao,nao,nao,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao
+Margot Robbie,atriz,feminino,australia,sim,1990s,cinema,nao,nao,nao,sim,nao,nao,sim,sim,nao,nao,nao,nao,nao,nao,nao
+Gal Gadot,atriz,feminino,israel,sim,1980s,cinema,nao,nao,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao
+Jim Carrey,ator,masculino,canada,sim,1960s,cinema,nao,nao,nao,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao
+Adam Sandler,ator,masculino,eua,sim,1960s,cinema,nao,nao,nao,nao,sim,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao
+Kevin Hart,ator,masculino,eua,sim,1970s,cinema,nao,nao,nao,nao,sim,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao
+Robin Williams,ator,masculino,eua,nao,1950s,cinema,sim,nao,nao,nao,sim,sim,sim,nao,nao,nao,nao,nao,nao,nao,nao
+Elon Musk,empresario,masculino,africa_do_sul,sim,1970s,tecnologia,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao
+Mark Zuckerberg,empresario,masculino,eua,sim,1980s,tecnologia,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao
+Bill Gates,empresario,masculino,eua,sim,1950s,tecnologia,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao
+Steve Jobs,empresario,masculino,eua,nao,1950s,tecnologia,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao
+Oprah Winfrey,apresentadora,feminino,eua,sim,1950s,televisao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao
+Ellen DeGeneres,apresentadora,feminino,eua,sim,1950s,televisao,nao,nao,nao,sim,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao
+Barack Obama,politico,masculino,eua,sim,1960s,politica,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,sim
+Donald Trump,politico,masculino,eua,sim,1940s,politica,nao,nao,nao,sim,nao,nao,nao,nao,nao,nao,nao,nao,nao,nao,sim
